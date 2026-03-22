@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POV App - Legal e Privacidade</title>
+    <style>
+        :root {
+            --bg-color: #f9f9fc;
+            --surface-color: #ffffff;
+            --text-primary: #1a1a24;
+            --text-secondary: #4a4a5e;
+            --primary-color: #5B8EFF;
+            --border-color: #e5e5ea;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #0f0f14;
+                --surface-color: #1a1a24;
+                --text-primary: #f2f2f7;
+                --text-secondary: #aeaeb2;
+                --border-color: #2c2c35;
+            }
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .card {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 18px;
+            color: var(--text-primary);
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p, ul {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: var(--text-primary);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2.062 12.348a1 1 0 0 1 1.376-.432L5 12.75l1.62-4.536A2 2 0 0 1 8.502 7h6.996a2 2 0 0 1 1.882 1.214l1.62 4.536 1.562-.834a1 1 0 0 1 1.376.432c.328.6.11 1.353-.487 1.671L20 13.5v2.5a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-1.5c0-.828-.672-1.5-1.5-1.5h-1c-.828 0-1.5.672-1.5 1.5v1.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5l-1.449-.777a1.21 1.21 0 0 1-.489-1.671z"></path>
+                </svg>
+                POV
+            </div>
+            <p>Point of View - Streaming App</p>
+            <p class="last-updated">Última atualização: 22 de Março de 2026</p>
+        </header>
+
+        <main>
+            <section class="card" id="privacidade">
+                <h1>Política de Privacidade e LGPD</h1>
+                
+                <h2>1. Introdução</h2>
+                <p>A sua privacidade é a nossa prioridade. Esta Política de Privacidade explica como a aplicação POV e os nossos dispositivos operam em estrita conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).</p>
+
+                <h2>2. Recolha e Tratamento de Dados</h2>
+                <p>Para fornecer os nossos serviços, recolhemos e armazenamos os seguintes dados:</p>
+                <ul>
+                    <li><strong>Identificação:</strong> Nome, E-mail e CPF (utilizado exclusivamente para validação de identidade e prevenção de fraudes na plataforma).</li>
+                    <li><strong>Telemetria:</strong> Nível de bateria, estabilidade de sinal e estado do hardware dos óculos conectados.</li>
+                </ul>
+
+                <h2>3. Tratamento de Multimédia (Vídeo e Fotos)</h2>
+                <p>Os óculos POV capturam imagem e áudio a pedido do utilizador. O POV atua exclusivamente como "ponte" de transmissão. Nós <strong>NÃO gravamos, não armazenamos e não analisamos</strong> as suas transmissões de vídeo ou áudio nos nossos servidores. O fluxo de dados ocorre diretamente entre o seu dispositivo e a plataforma de streaming de destino (Twitch, YouTube, etc.). O conteúdo transmitido é da inteira responsabilidade legal do utilizador.</p>
+
+                <h2>4. Partilha de Dados</h2>
+                <p>Os seus dados pessoais nunca são vendidos ou comercializados. Partilhamos informações apenas em casos de:</p>
+                <ul>
+                    <li>Integração via API expressamente autorizada por si (Ex: Login em serviços de streaming).</li>
+                    <li>Requisições legais ou ordens judiciais emitidas por autoridades competentes.</li>
+                </ul>
+
+                <h2>5. Os Seus Direitos (Art. 18, LGPD)</h2>
+                <p>O utilizador tem controlo total sobre os seus dados. A qualquer momento, é possível solicitar:</p>
+                <ul>
+                    <li>Acesso, alteração ou correção dos seus dados cadastrais.</li>
+                    <li>Anonimização, bloqueio ou eliminação de dados desnecessários.</li>
+                    <li>A eliminação permanente da sua conta e de todos os dados a ela associados.</li>
+                    <li>A revogação do consentimento de utilização previamente fornecido.</li>
+                </ul>
+            </section>
+
+            <section class="card" id="termos">
+                <h1>Termos de Uso do Hardware</h1>
+
+                <h2>1. Aceitação</h2>
+                <p>Ao emparelhar e utilizar os óculos POV (StreamGlasses), o utilizador concorda com estes termos de uso, que regem as diretrizes operacionais do hardware e as responsabilidades civis inerentes à sua utilização.</p>
+
+                <h2>2. Uso Adequado e Proteção a Terceiros (Indicador Visual)</h2>
+                <p>Para proteger a privacidade de terceiros e cumprir as normas internacionais para dispositivos vestíveis (wearables), os nossos óculos possuem um sistema de segurança nativo. Sempre que a câmara estiver ativa para fotografia, vídeo ou transmissão, um <strong>LED vermelho frontal (Tally Light) acender-se-á visivelmente</strong>. É terminantemente proibido adulterar, cobrir ou desativar fisicamente este LED, sob pena de bloqueio irreversível do dispositivo e responsabilização legal por violação de privacidade.</p>
+
+                <h2>3. Garantia Limitada</h2>
+                <p>O hardware possui garantia legal contra defeitos de fabrico. A garantia é automaticamente anulada em caso de danos causados por quedas, imersão em água (uso fora da certificação IP), abertura não autorizada do chassi ou utilização de carregadores incompatíveis com as especificações técnicas.</p>
+
+                <h2>4. Limitação de Responsabilidade</h2>
+                <p>O utilizador é o único e exclusivo responsável pelo conteúdo capturado e transmitido. A POV exime-se de qualquer responsabilidade relacionada com infrações de direitos de autor, invasão de privacidade de terceiros ou atos ilícitos cometidos durante a utilização do dispositivo em espaços públicos ou privados.</p>
+
+                <h2>5. Cuidados e Manutenção</h2>
+                <p>Limpe as lentes exclusivamente com o pano de microfibra fornecido. Evite a exposição prolongada do dispositivo a temperaturas superiores a 45°C para preservar a vida útil da bateria de lítio e a integridade dos sensores óticos.</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Se tiver dúvidas sobre os nossos termos ou sobre o tratamento dos seus dados, por favor contacte o nosso Encarregado de Proteção de Dados (DPO) através de:<br>
+            <a href="mailto:privacidade@pov.app">privacidade@pov.app</a></p>
+            <p>&copy; 2026 POV. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
