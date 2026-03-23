@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +14,7 @@
             --border-color: #e5e5ea;
         }
 
+        /* Suporte automático ao Dark Mode do celular/PC do usuário */
         @media (prefers-color-scheme: dark) {
             :root {
                 --bg-color: #0f0f14;
@@ -120,6 +121,25 @@
             text-decoration: underline;
         }
 
+        /* Estilo específico para o botão de Exclusão de Conta */
+        .btn-delete {
+            display: inline-block;
+            background-color: #ff3b30;
+            color: #ffffff !important;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-delete:hover {
+            background-color: #d32f2f;
+            text-decoration: none;
+        }
+
         @media (max-width: 600px) {
             .card {
                 padding: 25px;
@@ -146,49 +166,57 @@
                 <h1>Política de Privacidade e LGPD</h1>
                 
                 <h2>1. Introdução</h2>
-                <p>A sua privacidade é a nossa prioridade. Esta Política de Privacidade explica como a aplicação POV e os nossos dispositivos operam em estrita conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).</p>
+                <p>A sua privacidade é a nossa prioridade. Esta Política de Privacidade explica como o aplicativo POV e os nossos dispositivos operam em estrita conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).</p>
 
-                <h2>2. Recolha e Tratamento de Dados</h2>
-                <p>Para fornecer os nossos serviços, recolhemos e armazenamos os seguintes dados:</p>
+                <h2>2. Coleta e Tratamento de Dados</h2>
+                <p>Para fornecer os nossos serviços, coletamos e armazenamos os seguintes dados:</p>
                 <ul>
                     <li><strong>Identificação:</strong> Nome, E-mail e CPF (utilizado exclusivamente para validação de identidade e prevenção de fraudes na plataforma).</li>
                     <li><strong>Telemetria:</strong> Nível de bateria, estabilidade de sinal e estado do hardware dos óculos conectados.</li>
                 </ul>
 
-                <h2>3. Tratamento de Multimédia (Vídeo e Fotos)</h2>
-                <p>Os óculos POV capturam imagem e áudio a pedido do utilizador. O POV atua exclusivamente como "ponte" de transmissão. Nós <strong>NÃO gravamos, não armazenamos e não analisamos</strong> as suas transmissões de vídeo ou áudio nos nossos servidores. O fluxo de dados ocorre diretamente entre o seu dispositivo e a plataforma de streaming de destino (Twitch, YouTube, etc.). O conteúdo transmitido é da inteira responsabilidade legal do utilizador.</p>
+                <h2>3. Tratamento de Mídia (Vídeo e Fotos)</h2>
+                <p>Os óculos POV capturam imagem e áudio a pedido do usuário. O POV atua exclusivamente como "ponte" de transmissão. Nós <strong>NÃO gravamos, não armazenamos e não analisamos</strong> as suas transmissões de vídeo ou áudio nos nossos servidores. O fluxo de dados ocorre diretamente entre o seu dispositivo e a plataforma de streaming de destino (Twitch, YouTube, etc.). O conteúdo transmitido é da inteira responsabilidade legal do usuário.</p>
 
-                <h2>4. Partilha de Dados</h2>
-                <p>Os seus dados pessoais nunca são vendidos ou comercializados. Partilhamos informações apenas em casos de:</p>
+                <h2>4. Compartilhamento de Dados</h2>
+                <p>Os seus dados pessoais nunca são vendidos ou comercializados. Compartilhamos informações apenas em casos de:</p>
                 <ul>
-                    <li>Integração via API expressamente autorizada por si (Ex: Login em serviços de streaming).</li>
+                    <li>Integração via API expressamente autorizada por você (Ex: Login em serviços de streaming).</li>
                     <li>Requisições legais ou ordens judiciais emitidas por autoridades competentes.</li>
                 </ul>
 
                 <h2>5. Os Seus Direitos (Art. 18, LGPD)</h2>
-                <p>O utilizador tem controlo total sobre os seus dados. A qualquer momento, é possível solicitar:</p>
+                <p>O usuário tem controle total sobre os seus dados. A qualquer momento, é possível solicitar:</p>
                 <ul>
                     <li>Acesso, alteração ou correção dos seus dados cadastrais.</li>
                     <li>Anonimização, bloqueio ou eliminação de dados desnecessários.</li>
-                    <li>A eliminação permanente da sua conta e de todos os dados a ela associados.</li>
+                    <li>A exclusão permanente da sua conta e de todos os dados associados a ela.</li>
                     <li>A revogação do consentimento de utilização previamente fornecido.</li>
                 </ul>
+
+                <h2>6. Solicitação de Exclusão de Conta e Dados</h2>
+                <p>Em conformidade com as exigências da LGPD e as diretrizes da Google Play e App Store, você tem o direito de solicitar a exclusão permanente da sua conta e de todos os dados pessoais associados a ela (incluindo nome, CPF, e-mail e histórico de uso).</p>
+                <p>Para exercer esse direito, basta nos enviar um e-mail solicitando a exclusão. Clique no botão abaixo para gerar um e-mail automático ou envie sua solicitação diretamente para <strong>privacidade@pov.app</strong> informando o e-mail cadastrado no aplicativo.</p>
+                
+                <a href="mailto:privacidade@pov.app?subject=Solicitação de Exclusão de Conta e Dados&body=Olá,%0A%0ASolicito a exclusão permanente da minha conta no aplicativo POV e de todos os dados associados a ela.%0A%0AMeu e-mail de cadastro é: [DIGITE SEU E-MAIL AQUI]%0A%0AObrigado." class="btn-delete">
+                    Solicitar Exclusão de Dados
+                </a>
             </section>
 
             <section class="card" id="termos">
                 <h1>Termos de Uso do Hardware</h1>
 
                 <h2>1. Aceitação</h2>
-                <p>Ao emparelhar e utilizar os óculos POV (StreamGlasses), o utilizador concorda com estes termos de uso, que regem as diretrizes operacionais do hardware e as responsabilidades civis inerentes à sua utilização.</p>
+                <p>Ao parear e utilizar os óculos POV (StreamGlasses), o usuário concorda com estes termos de uso, que regem as diretrizes operacionais do hardware e as responsabilidades civis inerentes à sua utilização.</p>
 
                 <h2>2. Uso Adequado e Proteção a Terceiros (Indicador Visual)</h2>
-                <p>Para proteger a privacidade de terceiros e cumprir as normas internacionais para dispositivos vestíveis (wearables), os nossos óculos possuem um sistema de segurança nativo. Sempre que a câmara estiver ativa para fotografia, vídeo ou transmissão, um <strong>LED vermelho frontal (Tally Light) acender-se-á visivelmente</strong>. É terminantemente proibido adulterar, cobrir ou desativar fisicamente este LED, sob pena de bloqueio irreversível do dispositivo e responsabilização legal por violação de privacidade.</p>
+                <p>Para proteger a privacidade de terceiros e cumprir as normas internacionais para dispositivos vestíveis (wearables), os nossos óculos possuem um sistema de segurança nativo. Sempre que a câmera estiver ativa para fotografia, vídeo ou transmissão, um <strong>LED vermelho frontal (Tally Light) acenderá visivelmente</strong>. É terminantemente proibido adulterar, cobrir ou desativar fisicamente este LED, sob pena de bloqueio irreversível do dispositivo e responsabilização legal por violação de privacidade.</p>
 
                 <h2>3. Garantia Limitada</h2>
-                <p>O hardware possui garantia legal contra defeitos de fabrico. A garantia é automaticamente anulada em caso de danos causados por quedas, imersão em água (uso fora da certificação IP), abertura não autorizada do chassi ou utilização de carregadores incompatíveis com as especificações técnicas.</p>
+                <p>O hardware possui garantia legal contra defeitos de fabricação. A garantia é automaticamente anulada em caso de danos causados por quedas, imersão em água (uso fora da certificação IP), abertura não autorizada do chassi ou utilização de carregadores incompatíveis com as especificações técnicas.</p>
 
                 <h2>4. Limitação de Responsabilidade</h2>
-                <p>O utilizador é o único e exclusivo responsável pelo conteúdo capturado e transmitido. A POV exime-se de qualquer responsabilidade relacionada com infrações de direitos de autor, invasão de privacidade de terceiros ou atos ilícitos cometidos durante a utilização do dispositivo em espaços públicos ou privados.</p>
+                <p>O usuário é o único e exclusivo responsável pelo conteúdo capturado e transmitido. A POV exime-se de qualquer responsabilidade relacionada com infrações de direitos autorais, invasão de privacidade de terceiros ou atos ilícitos cometidos durante a utilização do dispositivo em espaços públicos ou privados.</p>
 
                 <h2>5. Cuidados e Manutenção</h2>
                 <p>Limpe as lentes exclusivamente com o pano de microfibra fornecido. Evite a exposição prolongada do dispositivo a temperaturas superiores a 45°C para preservar a vida útil da bateria de lítio e a integridade dos sensores óticos.</p>
@@ -196,7 +224,7 @@
         </main>
 
         <footer>
-            <p>Se tiver dúvidas sobre os nossos termos ou sobre o tratamento dos seus dados, por favor contacte o nosso Encarregado de Proteção de Dados (DPO) através de:<br>
+            <p>Em caso de dúvidas sobre os nossos termos ou sobre o tratamento dos seus dados, entre em contato com o nosso Encarregado de Proteção de Dados (DPO) através de:<br>
             <a href="mailto:privacidade@pov.app">privacidade@pov.app</a></p>
             <p>&copy; 2026 POV. Todos os direitos reservados.</p>
         </footer>
